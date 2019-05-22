@@ -25,3 +25,6 @@ Node.jsとGruntが利用可能になったら、プロジェクトルートフ�
 AppRTC開発サーバーを起動してソースコードを更新するたびに、grunt buildを実行してApp Engineパッケージを再コンパイルする必要があります。
 
 Google App Engine SDK開発サーバーを実行して、out / app_engineディレクトリからAppRTC開発サーバーを起動します。
+```
+<path to sdk>/dev_appserver.py ./out/app_engine
+```
